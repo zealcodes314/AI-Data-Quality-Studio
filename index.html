@@ -1,0 +1,166 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<section class="hero">
+  <h1 class="hero-oneline">Clean, validate, and score your data — upload a CSV or Excel file to preview it instantly.</h1>
+</section>
+
+<div class="stepper" id="workflowStepper">
+  <div class="step active" data-step="1">
+    <span class="step-circle">1</span>
+    <span class="step-label">Upload</span>
+  </div>
+  <div class="step-line"></div>
+  <div class="step" data-step="2">
+    <span class="step-circle">2</span>
+    <span class="step-label">Assess</span>
+  </div>
+  <div class="step-line"></div>
+  <div class="step" data-step="3">
+    <span class="step-circle">3</span>
+    <span class="step-label">Clean</span>
+  </div>
+  <div class="step-line"></div>
+  <div class="step" data-step="4">
+    <span class="step-circle">4</span>
+    <span class="step-label">Export</span>
+  </div>
+</div>
+
+<div class="section-label"><h3>Workspace</h3><div class="line"></div></div>
+
+<div class="app-shell">
+
+  <!-- ================= SIDEBAR ================= -->
+  <div class="panel sidebar">
+    <div class="panel-header"><span class="dot"></span><h2>Source</h2></div>
+    <div class="panel-body">
+      <div class="file-picker" id="dropZone">
+        <span class="drop-icon">📁</span>
+        <label for="fileInput">Choose File</label>
+        <span class="drop-text">or drag &amp; drop a file here</span>
+        <span id="fileName">No file selected</span>
+        <input type="file" id="fileInput" accept=".csv,.xlsx,.xls">
+      </div>
+
+      <button class="action-btn" id="btnUpload"><span class="ico">📤</span>Upload File</button>
+      <button class="action-btn mint" id="btnClean" disabled><span class="ico">🧹</span>Clean Data</button>
+      <button class="action-btn ghost" id="btnExport" disabled><span class="ico">📦</span>Export Excel</button>
+      <button class="action-btn ghost" id="btnReport" disabled><span class="ico">📄</span>Download PDF Report</button>
+      <button class="action-btn outline-danger" id="btnReset"><span class="ico">♻️</span>Reset</button>
+
+      <div id="statusMsg"></div>
+    </div>
+  </div>
+
+  <!-- ================= QUALITY SCORE + ISSUES ================= -->
+  <div class="panel">
+    <div class="panel-header"><span class="dot"></span><h2>Data Quality Score</h2></div>
+    <div class="panel-body">
+      <div class="score-wrap">
+        <div class="score-ring" id="scoreRing"><span class="num" id="scoreNum">—</span></div>
+        <div class="score-copy">
+          <div class="s-title" id="scoreTitle">No dataset scored yet</div>
+          <div class="s-sub" id="scoreSub">Upload a file to generate a quality score based on completeness, duplicates, and contact validity.</div>
+        </div>
+      </div>
+
+      <div class="issue-row">
+        <span class="label"><span class="swatch" style="background:var(--cyan)"></span>Missing values</span>
+        <span class="count" id="missingCount">—</span>
+      </div>
+      <div class="issue-row">
+        <span class="label"><span class="swatch" style="background:var(--blue-mid)"></span>Duplicate records</span>
+        <span class="count" id="dupCount">—</span>
+      </div>
+      <div class="issue-row">
+        <span class="label"><span class="swatch" style="background:var(--mint)"></span>Invalid emails <span class="col-hint" id="emailColHint"></span></span>
+        <span class="count" id="emailCount">—</span>
+      </div>
+      <div class="issue-row">
+        <span class="label"><span class="swatch" style="background:#f0a63e"></span>Invalid phone numbers <span class="col-hint" id="phoneColHint"></span></span>
+        <span class="count" id="phoneCount">—</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= METADATA ================= -->
+  <div class="panel">
+    <div class="panel-header"><span class="dot"></span><h2>Metadata</h2></div>
+    <div class="panel-body">
+      <div class="placeholder-note" id="metaEmpty">No file loaded yet — file details will appear here after upload.</div>
+      <div id="metaRows" style="display:none;">
+        <div class="meta-row"><span class="k">File name</span><span class="v" id="metaFilename">—</span></div>
+        <div class="meta-row"><span class="k">Rows</span><span class="v" id="metaRowsCount">—</span></div>
+        <div class="meta-row"><span class="k">Columns</span><span class="v" id="metaColsCount">—</span></div>
+        <div class="meta-row"><span class="k">Size</span><span class="v" id="metaSize">—</span></div>
+        <div class="meta-row"><span class="k">Status</span><span class="v" id="metaStatus">—</span></div>
+        <div class="meta-row"><span class="k">Email column</span><span class="v" id="metaEmailCol">—</span></div>
+        <div class="meta-row"><span class="k">Phone column</span><span class="v" id="metaPhoneCol">—</span></div>
+      </div>
+
+      <div class="tips-box">
+        <div class="tips-title">Quick tips</div>
+        <ul class="tips-list">
+          <li>Rename columns to include "email" or "phone" so they're auto-detected for validation.</li>
+          <li>Run <b>Clean Data</b> before exporting to fix duplicates and missing values.</li>
+          <li>Invalid emails/phones are flagged, not auto-corrected — review them manually.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ================= ANALYTICS ================= -->
+<div class="analytics-panel">
+  <div class="panel">
+    <div class="panel-header"><span class="dot"></span><h2>Analytics</h2></div>
+    <div class="panel-body analytics-grid">
+      <div class="chart-box">
+        <div class="chart-title">Missing values by column</div>
+        <div id="missingChart" class="chart-render"></div>
+        <div class="chart-empty" id="missingChartEmpty">Upload a file to see this chart.</div>
+      </div>
+      <div class="chart-box">
+        <div class="chart-title">Quality score breakdown</div>
+        <div id="scoreChart" class="chart-render"></div>
+        <div class="chart-empty" id="scoreChartEmpty">Upload a file to see this chart.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= RECENT UPLOADS ================= -->
+<div class="recent-panel">
+  <div class="panel">
+    <div class="panel-header"><span class="dot"></span><h2>Recent Uploads</h2></div>
+    <div class="panel-body" id="recentUploadsBody">
+      <div class="placeholder-note">No history yet — this fills in as you upload and clean files.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DATA PREVIEW ================= -->
+<div class="preview-panel">
+  <div class="panel">
+    <div class="panel-header"><span class="dot"></span><h2 id="previewHeading">Data Preview</h2></div>
+    <div class="preview-legend" id="previewLegend" style="display:none;">
+      <span class="legend-item"><span class="legend-swatch swatch-missing"></span>Missing value</span>
+      <span class="legend-item"><span class="legend-swatch swatch-invalid"></span>Invalid email / phone</span>
+      <span class="legend-item"><span class="legend-swatch swatch-duplicate"></span>Duplicate row</span>
+    </div>
+    <div class="preview-toolbar" id="previewToolbar" style="display:none;">
+      <input type="text" id="previewSearch" class="preview-search" placeholder="Search rows...">
+      <span class="search-hint">Click a column header to sort</span>
+    </div>
+    <div class="table-scroll" id="previewWrap">
+      <div class="preview-empty">Upload a file to preview its contents here.</div>
+    </div>
+    <div class="pagination" id="previewPagination"></div>
+  </div>
+</div>
+
+{% endblock %}

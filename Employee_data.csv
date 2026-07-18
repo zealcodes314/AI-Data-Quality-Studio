@@ -1,0 +1,51 @@
+Emp_ID,Name,Age,Gender,Department,Designation,Salary,Email,Phone,Joining_Date
+EMP001,Aarav Sharma,25,Male,IT,Software Engineer,55000,aarav.sharma@gmail.com,9876543210,2023-01-15
+EMP002,Priya Patel,28,Female,HR,HR Executive,48000,priya.patel@gmail.com,9876543211,2022-11-20
+EMP003,Rohan Mehta,31,Male,Finance,Accountant,62000,rohan.mehta@gmail.com,9876543212,2021-08-12
+EMP004,Sneha Nair,27,Female,Marketing,Marketing Executive,51000,sneha.nair@gmail.com,9876543213,2023-02-05
+EMP005,Karan Verma,35,Male,IT,Team Lead,90000,karan.verma@gmail.com,9876543214,2020-04-18
+EMP006,Ananya Gupta,24,Female,Sales,Sales Executive,45000,ananya.gupta@gmail.com,9876543215,2024-01-10
+EMP007,Rahul Singh,29,Male,Operations,Operations Analyst,60000,rahul.singh@gmail.com,9876543216,2022-07-11
+EMP008,Neha Joshi,26,Female,IT,QA Engineer,56000,neha.joshi@gmail.com,9876543217,2023-06-01
+EMP009,Vikram Rao,33,Male,Finance,Financial Analyst,70000,vikram.rao@gmail.com,9876543218,2021-05-14
+EMP010,Pooja Shah,30,Female,HR,HR Manager,75000,pooja.shah@gmail.com,9876543219,2019-09-30
+EMP011,Aditya Desai,27,Male,IT,Backend Developer,65000,aditya.desai@gmail.com,9876543220,2022-03-21
+EMP012,Riya Kapoor,25,Female,Sales,Sales Associate,47000,riya.kapoor@gmail.com,9876543221,2023-09-12
+EMP013,Mohit Jain,32,Male,Marketing,Marketing Manager,82000,mohit.jain@gmail.com,9876543222,2020-12-15
+EMP014,Isha Roy,29,Female,IT,Frontend Developer,63000,isha.roy@gmail.com,9876543223,2021-10-05
+EMP015,Arjun Kumar,34,Male,Operations,Operations Manager,88000,arjun.kumar@gmail.com,9876543224,2018-06-19
+EMP016,Kavya Iyer,26,Female,Finance,Accounts Executive,52000,kavya.iyer@gmail.com,9876543225,2023-03-07
+EMP017,Nikhil Soni,30,Male,IT,Data Analyst,68000,nikhil.soni@gmail.com,9876543226,2022-02-17
+EMP018,Simran Kaur,28,Female,Marketing,SEO Specialist,54000,simran.kaur@gmail.com,9876543227,2023-05-25
+EMP019,Harsh Patel,31,Male,Sales,Sales Manager,79000,harsh.patel@gmail.com,9876543228,2020-11-09
+EMP020,Aisha Khan,24,Female,HR,Recruiter,46000,aisha.khan@gmail.com,9876543229,2024-02-01
+EMP021,Yash Malhotra,29,Male,IT,DevOps Engineer,72000,yash.m@gmail.com,9876543230,2021-07-18
+EMP022,Meera Joshi,27,Female,Finance,Auditor,61000,meera.j@gmail.com,9876543231,2022-09-20
+EMP023,Ritesh Shah,33,Male,IT,System Administrator,74000,ritesh.s@gmail.com,9876543232,2019-12-12
+EMP024,Nisha Gupta,25,Female,Marketing,Content Writer,49000,nisha.g@gmail.com,9876543233,2023-04-08
+EMP025,Aman Bhatia,30,Male,Operations,Project Coordinator,67000,aman.b@gmail.com,9876543234,2021-01-19
+EMP026,Diya Patel,26,Female,IT,UI Designer,58000,diya.p@gmail.com,9876543235,2023-08-14
+EMP027,Manav Arora,34,Male,Finance,Finance Manager,92000,manav.a@gmail.com,9876543236,2018-10-10
+EMP028,Sana Sheikh,28,Female,Sales,Business Development Executive,53000,sana.s@gmail.com,9876543237,2022-06-11
+EMP029,Kunal Mehra,31,Male,IT,Full Stack Developer,78000,kunal.m@gmail.com,9876543238,2020-02-24
+EMP030,Radhika Sen,27,Female,HR,Talent Acquisition Specialist,56000,radhika.s@gmail.com,9876543239,2023-07-05
+EMP031,Dev Agarwal,29,Male,Marketing,Digital Marketing Executive,60000,dev.a@gmail.com,9876543240,2022-05-09
+EMP032,Shreya Rao,25,Female,Finance,Tax Consultant,54000,shreya.r@gmail.com,9876543241,2023-11-18
+EMP033,Akash Yadav,32,Male,IT,Cloud Engineer,85000,akash.y@gmail.com,9876543242,2021-03-12
+EMP034,Muskan Jain,24,Female,Operations,Operations Executive,45000,muskan.j@gmail.com,9876543243,2024-01-29
+EMP035,Saurabh Verma,35,Male,Sales,Regional Sales Manager,98000,saurabh.v@gmail.com,9876543244,2017-09-15
+EMP036,Tanvi Kulkarni,28,Female,IT,Business Analyst,69000,tanvi.k@gmail.com,9876543245,2022-08-02
+EMP037,Rohan Kulkarni,30,Male,HR,HR Business Partner,76000,rohan.k@gmail.com,9876543246,2020-05-27
+EMP038,Anjali Das,26,Female,Marketing,Graphic Designer,51000,anjali.d@gmail.com,9876543247,2023-10-03
+EMP039,Vivek Mishra,31,Male,Finance,Investment Analyst,81000,vivek.m@gmail.com,9876543248,2021-06-22
+EMP040,Pooja Nair,27,Female,IT,Data Engineer,73000,pooja.n@gmail.com,9876543249,2022-12-01
+EMP041,Abhishek Roy,29,Male,Operations,Logistics Coordinator,62000,abhishek.r@gmail.com,9876543250,2021-11-10
+EMP042,Neha Kapoor,25,Female,Sales,Customer Success Executive,50000,neha.k@gmail.com,9876543251,2023-02-16
+EMP043,Gaurav Sharma,33,Male,IT,Technical Architect,110000,gaurav.s@gmail.com,9876543252,2018-08-28
+EMP044,Ishita Mehta,26,Female,HR,Learning & Development Executive,55000,ishita.m@gmail.com,9876543253,2023-05-30
+EMP045,Nitin Joshi,34,Male,Finance,Senior Accountant,84000,nitin.j@gmail.com,9876543254,2020-09-07
+EMP046,Aarti Singh,28,Female,IT,Python Developer,76000,aarti.s@gmail.com,9876543255,2022-04-04
+EMP047,Raj Malhotra,30,Male,Marketing,Brand Manager,80000,raj.m@gmail.com,9876543256,2021-02-13
+EMP048,Bhavna Shah,27,Female,Sales,Account Manager,69000,bhavna.s@gmail.com,9876543257,2022-10-21
+EMP049,Siddharth Jain,32,Male,IT,Machine Learning Engineer,95000,siddharth.j@gmail.com,9876543258,2020-07-15
+EMP050,Aditi Verma,24,Female,Operations,Business Operations Associate,48000,aditi.v@gmail.com,9876543259,2024-03-11

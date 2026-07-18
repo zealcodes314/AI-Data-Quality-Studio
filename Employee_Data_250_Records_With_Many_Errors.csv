@@ -1,0 +1,291 @@
+Employee_ID,Name,Email,Phone,Department,City,Salary
+1,Ananya Sharma,ananya.sharma1@example.com,8283644962,HR,Bengaluru,82104.0
+2,Rohan Patel,rohan.patel2@example.com,8419135264,,Mumbai,
+3,Aditya Gupta,aditya.gupta3@example.com,9637630526,Sales,Chennai,74845.0
+4,Rohan Singh,rohan.singh4@example.com,12345,Operations,Delhi,
+5,Helen Kumar,helen.kumar5@example.com,7199539171,Sales,Mumbai,49115.0
+6,Rohan Mehta,,7834235154,Operations,Chennai,30486.0
+7,Vivaan Shah,vivaan.shah7@example.com,7359526506,IT,Bengaluru,112864.0
+8,Aditya Taylor,aditya.taylor8@example.com,9361523651,Marketing,Bengaluru,75514.0
+9,Neha Kumar,neha.kumar9@example.com,7699667256,Marketing,Mumbai,87264.0
+10,Ananya Patel,ananya.patel10@example.com,9765002777,Operations,Bengaluru,27060.0
+11,,bob.sharma11@example.com,7034088701,Sales,Pune,115582.0
+12,Vivaan Mehta,vivaan.mehta12@example.com,7518404075,IT,Ahmedabad,60385.0
+13,Grace Singh,grace.singh13@example.com,9723479127,Finance,Bengaluru,43054.0
+14,,ishaan.joshi14@example.com,8632596472,Sales,Delhi,48006.0
+15,Aarav Taylor,aarav.taylor15@example.com,7116749546,HR,Delhi,92568.0
+16,Grace Kumar,grace.kumar16@example.com,8943183094,HR,Hyderabad,33310.0
+17,Aisha Singh,aisha.singh17@example.com,7158020154,Marketing,Pune,72832.0
+18,Emma Brown,emma.brown18@example.com,98AB543210,QA,Mumbai,49128.0
+19,,,9350543351,IT,Ahmedabad,37725.0
+20,Aisha Patel,aisha.patel20@example.com,9113703931,Sales,Ahmedabad,50873.0
+21,Vivaan Shah,abc@@gmail.com,12345,Support,Hyderabad,78822.0
+22,Rahul Shah,rahul.shah22@example.com,12345,Marketing,Pune,30955.0
+23,Meera Patel,meera.patel23@example.com,8313374059,HR,Chennai,77251.0
+24,Alice Shah,alice.shah24@example.com,8184743432,Sales,Mumbai,31763.0
+25,Rohan Joshi,rohan.joshi25@example.com,7210603322,IT,Bengaluru,63717.0
+26,Emma Kumar,emma.kumar26@example.com,12345,Finance,Delhi,39641.0
+27,,alice.gupta27@example.com,8123341066,Support,Delhi,41810.0
+28,Arjun Sharma,invalid_email,7662905706,Operations,Pune,
+29,David Taylor,david.taylor29@example.com,8221166023,Support,Pune,55746.0
+30,,ananya.shah30@example.com,12345,QA,Mumbai,37413.0
+31,Diya Patel,diya.patel31@example.com,12345,IT,Ahmedabad,
+32,Pooja Taylor,invalid_email,8997158642,HR,Mumbai,100038.0
+33,Bob Sharma,bob.sharma33@example.com,12345,,Bengaluru,68811.0
+34,Nikhil Joshi,nikhil.joshi34@example.com,8262210884,Support,Mumbai,25038.0
+35,Priya Mehta,priya.mehta35@example.com,7761599698,Operations,Pune,59184.0
+36,Nikhil Kumar,invalid_email,8677069868,Marketing,Pune,59401.0
+37,Ishaan Sharma,ishaan.sharma37@example.com,9869879111,Operations,Hyderabad,79971.0
+38,Emma Taylor,emma.taylor38@example.com,8982885978,Support,Mumbai,83456.0
+39,Vivaan Joshi,vivaan.joshi39@example.com,7737123564,Sales,Chennai,38783.0
+40,Nikhil Gupta,abc@@gmail.com,7828121718,HR,Bengaluru,81619.0
+41,Ananya Singh,ananya.singh41@example.com,9839457152,Support,Ahmedabad,91597.0
+42,Helen Kumar,helen.kumar42@example.com,8936686965,HR,Mumbai,52238.0
+43,David Singh,david.singh43@example.com,9980476302,IT,Bengaluru,77800.0
+44,Aarav Brown,aarav.brown44@example.com,7784347284,Support,Chennai,101801.0
+45,Alice Sharma,alice.sharma45@example.com,9583512190,Operations,Pune,46918.0
+46,Ananya Sharma,ananya.sharma46@example.com,8328889463,Finance,Delhi,32261.0
+47,,abc@@gmail.com,7242086367,HR,Mumbai,75089.0
+48,Alice Joshi,alice.joshi48@example.com,7976855152,Marketing,Ahmedabad,98776.0
+49,Nikhil Brown,nikhil.brown49@example.com,98AB543210,Sales,Chennai,68721.0
+50,Eva Patel,abc@@gmail.com,7217143418,QA,Mumbai,33402.0
+51,Sneha Patel,sneha.patel51@example.com,7367023869,Finance,Mumbai,104678.0
+52,Rohan Patel,rohan.patel52@example.com,7635645203,Marketing,Mumbai,71803.0
+53,Diya Mehta,diya.mehta53@example.com,9214512774,Support,Bengaluru,111607.0
+54,John Brown,john.brown54@example.com,9008509499,QA,Bengaluru,70728.0
+55,David Kumar,abc@@gmail.com,8645655534,Finance,Ahmedabad,78416.0
+56,Aarav Sharma,aarav.sharma56@example.com,7457522062,Operations,Bengaluru,39287.0
+57,Grace Kumar,invalid_email,98AB543210,Sales,Hyderabad,46976.0
+58,Riya Kumar,riya.kumar58@example.com,9756489403,Support,Pune,101847.0
+59,,,7722670948,Finance,Delhi,71754.0
+60,Aisha Mehta,aisha.mehta60@example.com,9357973306,Sales,Chennai,102795.0
+61,Aditya Taylor,aditya.taylor61@example.com,9916811268,Support,Bengaluru,44617.0
+62,Rahul Shah,rahul.shah62@example.com,12345,IT,Ahmedabad,60270.0
+63,Ananya Taylor,abc@@gmail.com,7130441864,Operations,Hyderabad,97492.0
+64,,pooja.brown64@example.com,8421119172,HR,Hyderabad,47413.0
+65,Eva Singh,,8431370085,Finance,Delhi,79949.0
+66,Alice Patel,alice.patel66@example.com,12345,Operations,Chennai,94194.0
+67,Arjun Patel,arjun.patel67@example.com,12345,,Bengaluru,64892.0
+68,Vivaan Sharma,,7010774839,Operations,Mumbai,
+69,,invalid_email,8992204364,Marketing,Delhi,92155.0
+70,Riya Patel,,9168830981,Finance,Mumbai,
+71,Helen Kumar,helen.kumar71@example.com,12345,QA,Pune,70944.0
+72,Aditya Joshi,aditya.joshi72@example.com,7784792946,IT,Delhi,26940.0
+73,David Taylor,david.taylor73@example.com,7340502982,IT,Chennai,51006.0
+74,Karan Shah,karan.shah74@example.com,7039251711,HR,Bengaluru,35539.0
+75,Pooja Joshi,pooja.joshi75@example.com,7830090376,Finance,Hyderabad,66320.0
+76,,grace.brown76@example.com,8386873419,IT,Pune,82736.0
+77,Rohan Taylor,rohan.taylor77@example.com,12345,HR,Delhi,34089.0
+78,Helen Singh,helen.singh78@example.com,7179352646,Sales,Bengaluru,86187.0
+79,Bob Kumar,bob.kumar79@example.com,9389675880,IT,Chennai,55963.0
+80,Aditya Joshi,aditya.joshi80@example.com,8874920445,Operations,Bengaluru,51792.0
+81,Rahul Patel,,8535250712,Operations,Pune,35292.0
+82,Karan Brown,invalid_email,9945005384,IT,Chennai,45187.0
+83,Neha Sharma,neha.sharma83@example.com,9539953683,Marketing,Chennai,60665.0
+84,Sneha Sharma,invalid_email,8234336101,Support,Delhi,27292.0
+85,Rahul Brown,rahul.brown85@example.com,98AB543210,Operations,Delhi,91224.0
+86,Meera Patel,meera.patel86@example.com,,HR,Hyderabad,
+87,Neha Patel,neha.patel87@example.com,9873865076,QA,Hyderabad,103233.0
+88,John Kumar,invalid_email,7257655422,Sales,Pune,64402.0
+89,Karan Brown,,8524130785,QA,Mumbai,38066.0
+90,Rohan Mehta,,8172938115,HR,Hyderabad,
+91,Riya Kumar,riya.kumar91@example.com,98AB543210,Marketing,Ahmedabad,41150.0
+92,Pooja Kumar,pooja.kumar92@example.com,7027370326,Operations,Delhi,90060.0
+93,Riya Patel,riya.patel93@example.com,7293497737,Support,Bengaluru,71713.0
+94,Emma Brown,,9925191785,Finance,Mumbai,98297.0
+95,Aditya Joshi,,8003624779,Marketing,Ahmedabad,87477.0
+96,Aisha Taylor,aisha.taylor96@example.com,9243311711,Finance,Mumbai,94563.0
+97,Priya Joshi,priya.joshi97@example.com,8970772221,Operations,Mumbai,53747.0
+98,,aisha.gupta98@example.com,8781715198,Finance,Chennai,83697.0
+99,Alice Gupta,alice.gupta99@example.com,9487609829,Sales,Ahmedabad,91390.0
+100,Riya Sharma,riya.sharma100@example.com,9644956906,QA,Delhi,110139.0
+101,Helen Sharma,helen.sharma101@example.com,9614530327,QA,Delhi,
+102,Priya Taylor,priya.taylor102@example.com,7649997457,Support,Chennai,116075.0
+103,Vivaan Sharma,invalid_email,9550853381,QA,Ahmedabad,34887.0
+104,Vivaan Kumar,vivaan.kumar104@example.com,8271293785,IT,Bengaluru,85229.0
+105,Vivaan Kumar,vivaan.kumar105@example.com,98AB543210,Finance,Ahmedabad,65014.0
+106,Ananya Kumar,ananya.kumar106@example.com,8109677489,Support,Chennai,43018.0
+107,David Mehta,david.mehta107@example.com,9208351006,Marketing,Chennai,81539.0
+108,Aarav Patel,aarav.patel108@example.com,,Sales,Bengaluru,106093.0
+109,Arjun Singh,arjun.singh109@example.com,9692006070,Support,Ahmedabad,46876.0
+110,Rahul Brown,,12345,IT,Chennai,65262.0
+111,Ishaan Sharma,invalid_email,7860781042,HR,Bengaluru,40233.0
+112,Diya Singh,diya.singh112@example.com,9389634808,HR,Bengaluru,107146.0
+113,Alice Shah,alice.shah113@example.com,7666571258,Operations,Mumbai,83601.0
+114,Aditya Brown,aditya.brown114@example.com,7468067869,Support,Delhi,25225.0
+115,,john.kumar115@example.com,8177234164,Marketing,Pune,62323.0
+116,Priya Joshi,priya.joshi116@example.com,7570187901,Operations,Ahmedabad,28177.0
+117,,bob.gupta117@example.com,98AB543210,Sales,Bengaluru,95278.0
+118,Rahul Sharma,rahul.sharma118@example.com,,Sales,Delhi,42976.0
+119,Grace Gupta,grace.gupta119@example.com,12345,Sales,Mumbai,55174.0
+120,Sneha Mehta,sneha.mehta120@example.com,,,Ahmedabad,111639.0
+121,Riya Patel,riya.patel121@example.com,9903184071,,Hyderabad,92615.0
+122,Vivaan Singh,abc@@gmail.com,,QA,Mumbai,60254.0
+123,Eva Kumar,eva.kumar123@example.com,9691083071,Marketing,Mumbai,43014.0
+124,Eva Mehta,eva.mehta124@example.com,8058240662,HR,Hyderabad,52806.0
+125,Diya Sharma,diya.sharma125@example.com,7373979918,Operations,Hyderabad,96967.0
+126,Aisha Taylor,aisha.taylor126@example.com,8136091117,HR,Bengaluru,74885.0
+127,Priya Patel,priya.patel127@example.com,9030740033,Finance,Chennai,74885.0
+128,Neha Gupta,,7437686737,Operations,Mumbai,115786.0
+129,Grace Patel,abc@@gmail.com,9475117577,IT,Hyderabad,113754.0
+130,Sneha Sharma,invalid_email,,Marketing,Ahmedabad,36464.0
+131,Sneha Mehta,sneha.mehta131@example.com,7642604378,Sales,Ahmedabad,99247.0
+132,Bob Mehta,,8519148964,Operations,Hyderabad,
+133,Sneha Shah,sneha.shah133@example.com,9431567827,,Hyderabad,36177.0
+134,Karan Shah,karan.shah134@example.com,98AB543210,Sales,Ahmedabad,87215.0
+135,,abc@@gmail.com,7744726627,Finance,Chennai,116711.0
+136,Rahul Gupta,abc@@gmail.com,9504740967,Operations,Bengaluru,103245.0
+137,Riya Mehta,riya.mehta137@example.com,9022316519,IT,Mumbai,25197.0
+138,Neha Shah,neha.shah138@example.com,8000499740,QA,Pune,41651.0
+139,Rahul Shah,rahul.shah139@example.com,8338201506,Operations,Pune,94301.0
+140,Helen Gupta,invalid_email,,HR,Bengaluru,95143.0
+141,Rahul Kumar,rahul.kumar141@example.com,9886528897,HR,Mumbai,104501.0
+142,Alice Mehta,alice.mehta142@example.com,8382530244,IT,Mumbai,81831.0
+143,Diya Taylor,diya.taylor143@example.com,9760822560,Support,Hyderabad,49442.0
+144,Ananya Shah,ananya.shah144@example.com,7344426154,Marketing,Delhi,34167.0
+145,Bob Kumar,bob.kumar145@example.com,8120362205,QA,Bengaluru,48558.0
+146,Karan Joshi,karan.joshi146@example.com,7441564872,Sales,Chennai,117003.0
+147,Rohan Gupta,rohan.gupta147@example.com,12345,Support,Ahmedabad,95854.0
+148,Grace Shah,,8990290020,Support,Mumbai,93804.0
+149,David Sharma,david.sharma149@example.com,7437953185,Operations,Hyderabad,26023.0
+150,Priya Mehta,priya.mehta150@example.com,7527625930,IT,Pune,104296.0
+151,John Gupta,john.gupta151@example.com,7063791900,Finance,Delhi,69956.0
+152,Aditya Gupta,aditya.gupta152@example.com,12345,IT,Ahmedabad,54313.0
+153,Arjun Kumar,arjun.kumar153@example.com,8890794103,Support,Bengaluru,81456.0
+154,Aisha Kumar,aisha.kumar154@example.com,7294276331,Sales,Bengaluru,81631.0
+155,Aisha Patel,aisha.patel155@example.com,12345,Sales,Pune,51860.0
+156,Bob Shah,bob.shah156@example.com,12345,Finance,Chennai,32936.0
+157,Meera Brown,meera.brown157@example.com,7890284432,Marketing,Chennai,94197.0
+158,Arjun Gupta,invalid_email,8056069977,HR,Ahmedabad,40308.0
+159,Karan Singh,karan.singh159@example.com,,Marketing,Hyderabad,117162.0
+160,Pooja Singh,abc@@gmail.com,8957579812,Sales,Pune,72291.0
+161,Riya Taylor,abc@@gmail.com,7903996580,Finance,Delhi,39484.0
+162,Rahul Sharma,rahul.sharma162@example.com,7199992879,HR,Bengaluru,79162.0
+163,Nikhil Shah,nikhil.shah163@example.com,7183109964,Operations,Ahmedabad,101286.0
+164,Vivaan Singh,vivaan.singh164@example.com,9637796360,Operations,Chennai,43395.0
+165,,invalid_email,8660541607,Operations,Ahmedabad,35776.0
+166,David Singh,david.singh166@example.com,9559636853,Marketing,Hyderabad,44140.0
+167,Karan Gupta,abc@@gmail.com,98AB543210,Finance,Pune,94432.0
+168,Karan Sharma,,9706045725,Marketing,Chennai,82825.0
+169,Riya Shah,riya.shah169@example.com,9266213976,Sales,Hyderabad,117596.0
+170,Eva Joshi,eva.joshi170@example.com,9782085028,QA,Hyderabad,32458.0
+171,Ananya Gupta,invalid_email,9340747168,Finance,Mumbai,26499.0
+172,Helen Gupta,helen.gupta172@example.com,8988041003,HR,Pune,51834.0
+173,Alice Singh,alice.singh173@example.com,9067091766,QA,Bengaluru,90151.0
+174,Bob Brown,bob.brown174@example.com,9755537616,IT,Pune,79999.0
+175,Emma Mehta,,8036170417,Sales,Delhi,58522.0
+176,Rohan Mehta,rohan.mehta176@example.com,7362959676,QA,Mumbai,59804.0
+177,Helen Brown,,8116541235,QA,Chennai,
+178,Emma Brown,emma.brown178@example.com,8489864955,Operations,Chennai,40287.0
+179,Ananya Sharma,ananya.sharma179@example.com,12345,,Chennai,106239.0
+180,Aarav Gupta,aarav.gupta180@example.com,12345,Marketing,Ahmedabad,72225.0
+181,Diya Sharma,diya.sharma181@example.com,,Finance,Pune,50215.0
+182,Sneha Sharma,sneha.sharma182@example.com,12345,Operations,Chennai,69840.0
+183,Aarav Kumar,aarav.kumar183@example.com,9555580474,IT,Mumbai,36709.0
+184,Diya Patel,invalid_email,8173132694,HR,Delhi,100741.0
+185,,bob.joshi185@example.com,7118468766,HR,Bengaluru,117305.0
+186,John Singh,john.singh186@example.com,9495803188,Marketing,Chennai,53837.0
+187,Alice Kumar,alice.kumar187@example.com,9520220948,Support,Mumbai,99265.0
+188,Neha Taylor,neha.taylor188@example.com,8672717136,QA,Bengaluru,30902.0
+189,Eva Gupta,abc@@gmail.com,8974322616,Sales,Bengaluru,115835.0
+190,Eva Taylor,eva.taylor190@example.com,9427871604,Support,Delhi,57131.0
+191,Priya Joshi,priya.joshi191@example.com,8592731043,IT,Chennai,53572.0
+192,,priya.brown192@example.com,8954773288,Support,Mumbai,113888.0
+193,Sneha Mehta,sneha.mehta193@example.com,9172611517,Sales,Chennai,115276.0
+194,Ananya Kumar,ananya.kumar194@example.com,9653711976,QA,Chennai,86056.0
+195,Meera Brown,meera.brown195@example.com,8372130517,HR,Mumbai,69158.0
+196,Ishaan Mehta,ishaan.mehta196@example.com,9027709786,QA,Pune,84631.0
+197,Ananya Gupta,ananya.gupta197@example.com,8571249026,QA,Delhi,45405.0
+198,Neha Shah,,7687465540,Support,Mumbai,73219.0
+199,Meera Gupta,abc@@gmail.com,8462684897,Sales,Hyderabad,108933.0
+200,Grace Kumar,grace.kumar200@example.com,7029911617,QA,Delhi,32932.0
+201,Emma Sharma,emma.sharma201@example.com,8157318553,Sales,Hyderabad,
+202,Meera Patel,meera.patel202@example.com,8885960285,Support,Ahmedabad,88301.0
+203,,meera.mehta203@example.com,7660504975,Support,Bengaluru,108647.0
+204,Bob Patel,bob.patel204@example.com,9804943833,,Mumbai,
+205,David Gupta,david.gupta205@example.com,9541579048,Marketing,Mumbai,69405.0
+206,Priya Joshi,invalid_email,9466696861,Operations,Pune,76653.0
+207,Vivaan Taylor,vivaan.taylor207@example.com,9112478880,Sales,Mumbai,114657.0
+208,Rahul Sharma,rahul.sharma208@example.com,7690883926,IT,Ahmedabad,64194.0
+209,Alice Sharma,alice.sharma209@example.com,12345,Finance,Hyderabad,111497.0
+210,John Patel,john.patel210@example.com,12345,HR,Delhi,88797.0
+211,Meera Joshi,meera.joshi211@example.com,8175803746,Finance,Mumbai,108265.0
+212,David Kumar,david.kumar212@example.com,8036106689,Operations,Ahmedabad,95943.0
+213,,helen.gupta213@example.com,9913093051,QA,Ahmedabad,115881.0
+214,Pooja Mehta,pooja.mehta214@example.com,8952869315,Support,Pune,82540.0
+215,Priya Kumar,priya.kumar215@example.com,9007742405,Marketing,Pune,49084.0
+216,Priya Joshi,priya.joshi216@example.com,7167402642,Finance,Mumbai,87209.0
+217,Rahul Brown,rahul.brown217@example.com,98AB543210,IT,Mumbai,115410.0
+218,Ishaan Joshi,ishaan.joshi218@example.com,7762250952,IT,Hyderabad,
+219,Priya Singh,priya.singh219@example.com,9200358917,Marketing,Pune,64591.0
+220,John Shah,,98AB543210,HR,Chennai,93604.0
+221,David Brown,,8735214901,Sales,Chennai,58755.0
+222,Riya Joshi,riya.joshi222@example.com,7840258618,IT,Pune,86295.0
+223,Ishaan Singh,ishaan.singh223@example.com,8826126361,QA,Mumbai,103105.0
+224,Arjun Joshi,arjun.joshi224@example.com,7611179188,,Chennai,59415.0
+225,,emma.shah225@example.com,98AB543210,IT,Chennai,89371.0
+226,Helen Shah,helen.shah226@example.com,7558745991,Finance,Mumbai,35167.0
+227,Grace Joshi,,7047228500,HR,Pune,85031.0
+228,Vivaan Joshi,vivaan.joshi228@example.com,8265144274,Sales,Ahmedabad,28725.0
+229,Meera Kumar,meera.kumar229@example.com,9526604320,Support,Bengaluru,47149.0
+230,Bob Brown,bob.brown230@example.com,12345,Operations,Delhi,114460.0
+231,Karan Shah,karan.shah231@example.com,9444702137,Finance,Chennai,49996.0
+232,John Taylor,john.taylor232@example.com,9431589763,Sales,Chennai,72795.0
+233,Neha Patel,neha.patel233@example.com,8761363443,Operations,Bengaluru,104259.0
+234,Eva Brown,eva.brown234@example.com,7295025772,HR,Bengaluru,65359.0
+235,Alice Shah,alice.shah235@example.com,8620484064,Marketing,Hyderabad,43568.0
+236,Karan Taylor,karan.taylor236@example.com,8696784806,Support,Ahmedabad,109452.0
+237,Grace Gupta,grace.gupta237@example.com,7968871429,IT,Hyderabad,72189.0
+238,Karan Kumar,karan.kumar238@example.com,9653099838,Sales,Hyderabad,52407.0
+239,Riya Patel,riya.patel239@example.com,8696317799,IT,Pune,57720.0
+240,Sneha Joshi,sneha.joshi240@example.com,9162074643,Marketing,Ahmedabad,118578.0
+241,Nikhil Shah,nikhil.shah241@example.com,9120747693,Support,Pune,37781.0
+242,Bob Singh,bob.singh242@example.com,8880851827,,Chennai,93649.0
+243,Riya Shah,invalid_email,9421216480,Sales,Bengaluru,33977.0
+244,Aditya Kumar,aditya.kumar244@example.com,8259494094,Operations,Hyderabad,88397.0
+245,Aisha Shah,aisha.shah245@example.com,9983290271,Support,Ahmedabad,48196.0
+246,Alice Singh,alice.singh246@example.com,8555156207,Sales,Bengaluru,29001.0
+247,David Patel,david.patel247@example.com,7417920891,IT,Pune,58620.0
+248,Aditya Singh,aditya.singh248@example.com,,Finance,Hyderabad,
+249,Neha Brown,neha.brown249@example.com,98AB543210,Sales,Delhi,35863.0
+250,Alice Kumar,alice.kumar250@example.com,98AB543210,Marketing,Delhi,115935.0
+143,Diya Taylor,diya.taylor143@example.com,9760822560,Support,Hyderabad,49442.0
+7,Vivaan Shah,vivaan.shah7@example.com,7359526506,IT,Bengaluru,112864.0
+98,,aisha.gupta98@example.com,8781715198,Finance,Chennai,83697.0
+61,Aditya Taylor,aditya.taylor61@example.com,9916811268,Support,Bengaluru,44617.0
+113,Alice Shah,alice.shah113@example.com,7666571258,Operations,Mumbai,83601.0
+182,Sneha Sharma,sneha.sharma182@example.com,12345,Operations,Chennai,69840.0
+198,Neha Shah,,7687465540,Support,Mumbai,73219.0
+185,,bob.joshi185@example.com,7118468766,HR,Bengaluru,117305.0
+10,Ananya Patel,ananya.patel10@example.com,9765002777,Operations,Bengaluru,27060.0
+105,Vivaan Kumar,vivaan.kumar105@example.com,98AB543210,Finance,Ahmedabad,65014.0
+201,Emma Sharma,emma.sharma201@example.com,8157318553,Sales,Hyderabad,
+217,Rahul Brown,rahul.brown217@example.com,98AB543210,IT,Mumbai,115410.0
+237,Grace Gupta,grace.gupta237@example.com,7968871429,IT,Hyderabad,72189.0
+241,Nikhil Shah,nikhil.shah241@example.com,9120747693,Support,Pune,37781.0
+68,Vivaan Sharma,,7010774839,Operations,Mumbai,
+225,,emma.shah225@example.com,98AB543210,IT,Chennai,89371.0
+195,Meera Brown,meera.brown195@example.com,8372130517,HR,Mumbai,69158.0
+16,Grace Kumar,grace.kumar16@example.com,8943183094,HR,Hyderabad,33310.0
+178,Emma Brown,emma.brown178@example.com,8489864955,Operations,Chennai,40287.0
+25,Rohan Joshi,rohan.joshi25@example.com,7210603322,IT,Bengaluru,63717.0
+248,Aditya Singh,aditya.singh248@example.com,,Finance,Hyderabad,
+20,Aisha Patel,aisha.patel20@example.com,9113703931,Sales,Ahmedabad,50873.0
+115,,john.kumar115@example.com,8177234164,Marketing,Pune,62323.0
+69,,invalid_email,8992204364,Marketing,Delhi,92155.0
+177,Helen Brown,,8116541235,QA,Chennai,
+46,Ananya Sharma,ananya.sharma46@example.com,8328889463,Finance,Delhi,32261.0
+56,Aarav Sharma,aarav.sharma56@example.com,7457522062,Operations,Bengaluru,39287.0
+11,,bob.sharma11@example.com,7034088701,Sales,Pune,115582.0
+31,Diya Patel,diya.patel31@example.com,12345,IT,Ahmedabad,
+121,Riya Patel,riya.patel121@example.com,9903184071,,Hyderabad,92615.0
+202,Meera Patel,meera.patel202@example.com,8885960285,Support,Ahmedabad,88301.0
+34,Nikhil Joshi,nikhil.joshi34@example.com,8262210884,Support,Mumbai,25038.0
+142,Alice Mehta,alice.mehta142@example.com,8382530244,IT,Mumbai,81831.0
+220,John Shah,,98AB543210,HR,Chennai,93604.0
+26,Emma Kumar,emma.kumar26@example.com,12345,Finance,Delhi,39641.0
+112,Diya Singh,diya.singh112@example.com,9389634808,HR,Bengaluru,107146.0
+19,,,9350543351,IT,Ahmedabad,37725.0
+197,Ananya Gupta,ananya.gupta197@example.com,8571249026,QA,Delhi,45405.0
+181,Diya Sharma,diya.sharma181@example.com,,Finance,Pune,50215.0
+160,Pooja Singh,abc@@gmail.com,8957579812,Sales,Pune,72291.0

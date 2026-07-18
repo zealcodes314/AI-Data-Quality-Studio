@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}AI Data Quality & Cleansing Studio{% endblock %}</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="icon" type="image/png" href="{{ url_for('static', filename='logo.png') }}">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="navbar-left">
+    <div class="logo-badge">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="AI Data Quality & Cleansing Studio logo">
+    </div>
+    <div>
+      <div class="brand-name">AI Data Quality & Cleansing Studio</div>
+      <div class="brand-sub">upload &rarr; assess &rarr; clean &rarr; export</div>
+    </div>
+  </div>
+
+  <div class="navbar-right">
+    <span class="status-indicator"><span class="status-dot"></span>System Online</span>
+    <a href="{{ url_for('index') }}" class="nav-link active">Dashboard</a>
+    <a href="#" class="nav-link" id="helpLink">Help</a>
+  </div>
+</nav>
+
+<!-- ================= PAGE CONTENT ================= -->
+<div class="page-wrap">
+  {% block content %}{% endblock %}
+</div>
+
+<!-- ================= HELP MODAL ================= -->
+<div class="modal-overlay" id="helpOverlay">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3>How to use this dashboard</h3>
+      <button class="modal-close" id="helpClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="modal-body">
+      <ol>
+        <li><b>Choose File</b> — pick a <code>.csv</code>, <code>.xlsx</code>, or <code>.xls</code> file from your computer.</li>
+        <li><b>Upload File</b> — sends it to the server and shows a data quality report, metadata, and a full preview table.</li>
+        <li><b>Clean Data</b> — removes duplicate rows and fills missing values (numeric columns use the column average, text columns use "Unknown").</li>
+        <li><b>Export Excel</b> — downloads the current (cleaned) dataset as a ready-to-use <code>.xlsx</code> file.</li>
+        <li><b>Reset</b> — clears the workspace so you can start over with a new file.</li>
+      </ol>
+      <p><b>Tip:</b> name your columns with "email" or "phone" in them (e.g. <code>customer_email</code>, <code>phone_number</code>) so the app can automatically detect and validate them.</p>
+      <p><b>Note:</b> invalid emails/phone numbers are flagged for your review, not automatically corrected — this avoids silently introducing wrong data.</p>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}" defer></script>
+{% block scripts %}{% endblock %}
+
+</body>
+</html>
